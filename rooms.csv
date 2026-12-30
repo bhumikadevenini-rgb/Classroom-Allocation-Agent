@@ -1,0 +1,13 @@
+room_id,building,capacity,room_type,has_projector,has_ac,is_accessible,equipment
+A-101,Block A,60,Lecture Hall,True,True,True,"Projector, Smartboard, Mic"
+A-102,Block A,40,Classroom,True,False,True,"Projector, Whiteboard"
+A-201,Block A,120,Auditorium,True,True,True,"Dual Projector, Stage, Mic, Recording"
+A-202,Block A,35,Seminar Room,True,True,False,"Smart TV, Conference Table"
+B-101,Block B,30,Computer Lab,True,True,True,"30 PCs, Projector, LAN"
+B-102,Block B,45,Computer Lab,True,True,True,"45 PCs, Dual Projector, GPU Nodes"
+B-201,Block B,50,Classroom,True,True,False,"Projector, Whiteboard"
+B-202,Block B,25,Seminar Room,True,False,False,"Whiteboard, Smart TV"
+C-101,Block C,80,Lecture Hall,True,True,True,"Projector, Mic, Tiered Seating"
+C-102,Block C,35,Electronics Lab,False,False,True,"Oscilloscopes, Breadboards, Power Supplies"
+C-201,Block C,55,Classroom,True,False,False,"Projector, Whiteboard"
+C-202,Block C,20,Tutorial Room,False,False,True,Whiteboard
