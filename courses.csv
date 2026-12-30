@@ -1,0 +1,15 @@
+course_id,course_name,instructor,expected_students,required_type,needs_projector,needs_ac,needs_accessible,preferred_time,duration_hours
+CS101,Intro to Programming,Dr. A. Sharma,42,Computer Lab,True,True,True,Mon 09:00,2
+CS204,Data Structures & Algorithms,Prof. R. Verma,55,Lecture Hall,True,True,True,Mon 09:00,1
+AI301,Machine Learning Lab,Dr. P. Nair,28,Computer Lab,True,True,False,Mon 11:00,2
+MA102,Linear Algebra,Prof. S. Gupta,75,Lecture Hall,True,False,True,Mon 10:00,1
+EC201,Digital Circuits Lab,Dr. K. Rao,30,Electronics Lab,False,False,True,Tue 09:00,2
+DS401,Big Data Seminar,Dr. M. Iyer,22,Seminar Room,True,True,False,Tue 11:00,1
+CS305,Operating Systems,Prof. R. Verma,48,Classroom,True,False,False,Tue 14:00,1
+HU101,Ethics in AI,Prof. N. Das,105,Auditorium,True,True,True,Wed 10:00,1
+AI302,Natural Language Processing,Dr. P. Nair,38,Classroom,True,True,False,Wed 14:00,1
+CS102,Web Development Lab,Dr. A. Sharma,26,Computer Lab,True,True,True,Thu 09:00,2
+MA201,Probability & Statistics,Prof. S. Gupta,50,Classroom,True,False,False,Thu 11:00,1
+DS402,Capstone Review,Dr. M. Iyer,18,Tutorial Room,False,False,True,Fri 10:00,1
+CS410,Deep Learning,Dr. P. Nair,40,Computer Lab,True,True,True,Fri 14:00,2
+EC205,Signals & Systems,Dr. K. Rao,60,Lecture Hall,True,True,True,Mon 09:00,1
